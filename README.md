@@ -2,16 +2,10 @@
 
 ## Hey, I’m Jax 👋
 
-When I first wrote this page in 2022, I was part of [HashLips](https://github.com/HashLips)
-and learning to build on Solana.
+I work at Solana Labs and make games with my studio, BitFishy.
+For fun, I tinker with hobby projects and open source them here on GitHub.
 
-I started out making tools for NFT artists. Somewhere along the way I built
-[Longtails](https://github.com/SolanaJax/longtails), a farm where the tokens in your wallet
-become pixel pets. You can tell how the market’s doing by the look on their faces.
-
-**[Try the farm without a wallet →](https://longtails-five.vercel.app/w/demo)**
-
-### A few other things I’ve built
+### A few things I’ve built
 
 <img src="assets/gem.svg" width="24" height="24" align="absmiddle" alt=""> &nbsp;**[Solana NFT Rarity](https://github.com/SolanaJax/solana-nft-rarity)** · Rank NFTs before minting or explore a live collection.
 
